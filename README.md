@@ -17,4 +17,4 @@ python3 -P -s main.py
 cat /output/entry.txt
 ```
 
-`main.py` validates that the line is 1–140 characters and writes it, UTF-8, to `/output/entry.txt`.
+`main.py` validates that the line is a single line of 1–140 characters (no whitespace-only text, no leading/trailing padding, no control characters) and writes it exactly as-is — UTF-8, no trailing newline — to `/output/entry.txt`.
